@@ -1,0 +1,1012 @@
+[
+ {
+  "key": "sound.scale_mode",
+  "level": "recording",
+  "type": "object",
+  "many": false,
+  "fields": {
+   "name": "text",
+   "tonic": "text?",
+   "degrees_cents": "numbers?"
+  },
+  "vocab": [],
+  "timed": false,
+  "confirm": [
+   "measurement",
+   "listening"
+  ],
+  "what": "Scale or mode, with the notes actually sung.",
+  "added": false
+ },
+ {
+  "key": "sound.range",
+  "level": "recording",
+  "type": "object",
+  "many": false,
+  "fields": {
+   "low_midi": "number",
+   "high_midi": "number"
+  },
+  "vocab": [],
+  "timed": false,
+  "confirm": [
+   "measurement",
+   "listening"
+  ],
+  "what": "Lowest and highest sung notes (MIDI numbers; decimals allowed).",
+  "added": false
+ },
+ {
+  "key": "sound.contour",
+  "level": "recording",
+  "type": "object",
+  "many": true,
+  "fields": {
+   "shape": "text",
+   "detail": "text?"
+  },
+  "vocab": [],
+  "timed": true,
+  "confirm": [
+   "measurement",
+   "listening"
+  ],
+  "what": "Shape of the melody, phrase by phrase if it changes.",
+  "added": false
+ },
+ {
+  "key": "sound.between_pitches",
+  "level": "recording",
+  "type": "object",
+  "many": true,
+  "fields": {
+   "degree": "text",
+   "cents_from_standard": "number",
+   "stable": "text?"
+  },
+  "vocab": [],
+  "timed": true,
+  "confirm": [
+   "measurement",
+   "listening"
+  ],
+  "what": "Notes that sit between standard pitches. Record where they sit; do not round them.",
+  "added": false
+ },
+ {
+  "key": "sound.tempo",
+  "level": "recording",
+  "type": "object",
+  "many": false,
+  "fields": {
+   "median_bpm": "number",
+   "low_bpm": "number?",
+   "high_bpm": "number?"
+  },
+  "vocab": [],
+  "timed": false,
+  "confirm": [
+   "measurement",
+   "listening"
+  ],
+  "what": "Typical pulse in beats per minute, with the slowest and fastest. Free rhythm has no tempo: leave this empty and say so in sound.meter.",
+  "added": false
+ },
+ {
+  "key": "sound.meter",
+  "level": "recording",
+  "type": "enum",
+  "many": true,
+  "fields": {},
+  "vocab": [
+   "free",
+   "duple",
+   "triple",
+   "compound",
+   "additive",
+   "mixed",
+   "ambiguous"
+  ],
+  "timed": true,
+  "confirm": [
+   "measurement",
+   "listening"
+  ],
+  "what": "Meter, or free rhythm.",
+  "added": false
+ },
+ {
+  "key": "sound.rhythm_layers",
+  "level": "recording",
+  "type": "object",
+  "many": true,
+  "fields": {
+   "layer": "text",
+   "pattern": "text",
+   "relation": "text?"
+  },
+  "vocab": [],
+  "timed": true,
+  "confirm": [
+   "listening"
+  ],
+  "what": "Each layer of rhythm sounding at once.",
+  "added": false
+ },
+ {
+  "key": "sound.tempo_change",
+  "level": "recording",
+  "type": "object",
+  "many": true,
+  "fields": {
+   "direction": "faster|slower",
+   "manner": "gradual|sudden",
+   "from_bpm": "number",
+   "to_bpm": "number",
+   "cause": "performers|tape or equipment|unknown"
+  },
+  "vocab": [],
+  "timed": true,
+  "confirm": [
+   "measurement",
+   "listening"
+  ],
+  "what": "Where the performance speeds up or slows down. Data, never corrected.",
+  "added": false
+ },
+ {
+  "key": "sound.tempo_curve",
+  "level": "recording",
+  "type": "series",
+  "many": false,
+  "fields": {},
+  "vocab": [],
+  "timed": false,
+  "confirm": [
+   "measurement",
+   "listening"
+  ],
+  "what": "Tempo over the whole recording: a CSV in data/series/ with columns seconds,bpm.",
+  "added": false
+ },
+ {
+  "key": "sound.form",
+  "level": "recording",
+  "type": "enum",
+  "many": true,
+  "fields": {},
+  "vocab": [
+   "call and response",
+   "verse and refrain",
+   "lined out",
+   "strophic",
+   "repeated cycle",
+   "litany",
+   "medley",
+   "spoken",
+   "instrumental",
+   "other"
+  ],
+  "timed": true,
+  "confirm": [
+   "listening",
+   "document"
+  ],
+  "what": "How the song is built.",
+  "added": false
+ },
+ {
+  "key": "sound.section",
+  "level": "recording",
+  "type": "object",
+  "many": true,
+  "fields": {
+   "label": "text",
+   "role": "text?"
+  },
+  "vocab": [],
+  "timed": true,
+  "confirm": [
+   "listening",
+   "measurement"
+  ],
+  "what": "One section, with start and end.",
+  "added": false
+ },
+ {
+  "key": "sound.texture",
+  "level": "recording",
+  "type": "enum",
+  "many": true,
+  "fields": {},
+  "vocab": [
+   "solo",
+   "unison",
+   "octaves",
+   "harmony",
+   "heterophony",
+   "drone",
+   "counterpoint"
+  ],
+  "timed": true,
+  "confirm": [
+   "listening"
+  ],
+  "what": "How the voices relate. Heterophony is voices overlapping with small differences.",
+  "added": false
+ },
+ {
+  "key": "sound.voice_quality",
+  "level": "recording",
+  "type": "object",
+  "many": true,
+  "fields": {
+   "quality": "ornament|moan|shout|slide|vibrato|whistle|falsetto|breath|growl|other",
+   "detail": "text?",
+   "voice": "text?"
+  },
+  "vocab": [],
+  "timed": true,
+  "confirm": [
+   "listening",
+   "measurement"
+  ],
+  "what": "Ornaments, moans, shouts, slides, vibrato and the like, and who does them.",
+  "added": false
+ },
+ {
+  "key": "sound.percussion",
+  "level": "recording",
+  "type": "object",
+  "many": true,
+  "fields": {
+   "part": "clap|stick|foot|drum|rattle|leaf rattle|other",
+   "pattern": "text",
+   "detail": "text?"
+  },
+  "vocab": [],
+  "timed": true,
+  "confirm": [
+   "listening",
+   "measurement"
+  ],
+  "what": "Each percussion part and its pattern.",
+  "added": false
+ },
+ {
+  "key": "sound.instrument",
+  "level": "recording",
+  "type": "text",
+  "many": true,
+  "fields": {},
+  "vocab": [],
+  "timed": true,
+  "confirm": [
+   "listening",
+   "document"
+  ],
+  "what": "Instruments heard.",
+  "added": true
+ },
+ {
+  "key": "sound.chords",
+  "level": "song",
+  "type": "text",
+  "many": true,
+  "fields": {},
+  "vocab": [],
+  "timed": false,
+  "confirm": [
+   "listening",
+   "measurement"
+  ],
+  "what": "Chord chart, for learning the song.",
+  "added": true
+ },
+ {
+  "key": "text.lyrics",
+  "level": "song",
+  "type": "text",
+  "many": true,
+  "fields": {},
+  "vocab": [],
+  "timed": false,
+  "confirm": [
+   "listening",
+   "document",
+   "oral"
+  ],
+  "what": "The words as documented for the song.",
+  "added": false
+ },
+ {
+  "key": "text.transcript",
+  "level": "recording",
+  "type": "object",
+  "many": true,
+  "fields": {
+   "line": "text",
+   "voice": "text?"
+  },
+  "vocab": [],
+  "timed": true,
+  "confirm": [
+   "listening",
+   "oral"
+  ],
+  "what": "The words sung in this performance, line by line.",
+  "added": false
+ },
+ {
+  "key": "text.difference",
+  "level": "recording",
+  "type": "object",
+  "many": true,
+  "fields": {
+   "documented": "text",
+   "sung": "text"
+  },
+  "vocab": [],
+  "timed": true,
+  "confirm": [
+   "listening",
+   "oral"
+  ],
+  "what": "How this performance's words differ from the documented ones.",
+  "added": false
+ },
+ {
+  "key": "text.line_status",
+  "level": "recording",
+  "type": "object",
+  "many": true,
+  "fields": {
+   "line": "text",
+   "status": "fixed|improvised|varies",
+   "basis": "text"
+  },
+  "vocab": [],
+  "timed": true,
+  "confirm": [
+   "listening",
+   "document",
+   "oral"
+  ],
+  "what": "Whether a line is fixed or improvised by the leader. Needs two or more performances, or a singer who says so.",
+  "added": false
+ },
+ {
+  "key": "text.language",
+  "level": "song",
+  "type": "text",
+  "many": true,
+  "fields": {},
+  "vocab": [],
+  "timed": false,
+  "confirm": [
+   "listening",
+   "document",
+   "oral"
+  ],
+  "what": "Language or languages.",
+  "added": false
+ },
+ {
+  "key": "text.dialect",
+  "level": "recording",
+  "type": "text",
+  "many": true,
+  "fields": {},
+  "vocab": [],
+  "timed": false,
+  "confirm": [
+   "listening",
+   "document",
+   "oral"
+  ],
+  "what": "Dialect or regional variety.",
+  "added": false
+ },
+ {
+  "key": "text.pronunciation",
+  "level": "recording",
+  "type": "object",
+  "many": true,
+  "fields": {
+   "word": "text",
+   "sounded": "text",
+   "note": "text?"
+  },
+  "vocab": [],
+  "timed": true,
+  "confirm": [
+   "listening",
+   "document",
+   "oral"
+  ],
+  "what": "Pronunciation worth recording.",
+  "added": false
+ },
+ {
+  "key": "text.translation",
+  "level": "song",
+  "type": "object",
+  "many": true,
+  "fields": {
+   "language": "text",
+   "text": "text",
+   "translator": "text?"
+  },
+  "vocab": [],
+  "timed": false,
+  "confirm": [
+   "document",
+   "oral"
+  ],
+  "what": "Translation, and whose it is.",
+  "added": true
+ },
+ {
+  "key": "text.scripture",
+  "level": "song",
+  "type": "object",
+  "many": true,
+  "fields": {
+   "line": "text",
+   "source": "text",
+   "relation": "quotation|paraphrase|allusion"
+  },
+  "vocab": [],
+  "timed": false,
+  "confirm": [
+   "document"
+  ],
+  "what": "Scripture or sacred text behind the words, from any tradition.",
+  "added": false
+ },
+ {
+  "key": "text.shared_verse",
+  "level": "song",
+  "type": "object",
+  "many": true,
+  "fields": {
+   "verse": "text",
+   "also_in": "text"
+  },
+  "vocab": [],
+  "timed": false,
+  "confirm": [
+   "document",
+   "listening"
+  ],
+  "what": "A verse that also occurs in another song.",
+  "added": false
+ },
+ {
+  "key": "text.syllables",
+  "level": "song",
+  "type": "object",
+  "many": true,
+  "fields": {
+   "syllables": "text",
+   "basis": "text"
+  },
+  "vocab": [],
+  "timed": false,
+  "confirm": [
+   "document",
+   "oral"
+  ],
+  "what": "Syllables without word meaning. Say who says they have none: a word in an unfamiliar language is not a vocable.",
+  "added": false
+ },
+ {
+  "key": "performance.performer",
+  "level": "recording",
+  "type": "text",
+  "many": true,
+  "fields": {},
+  "vocab": [],
+  "timed": false,
+  "confirm": [
+   "document",
+   "oral",
+   "listening"
+  ],
+  "what": "Who is heard singing or playing. A name in a filename may be the teacher or the collector instead.",
+  "added": true
+ },
+ {
+  "key": "performance.function",
+  "level": "recording",
+  "type": "enum",
+  "many": true,
+  "fields": {},
+  "vocab": [
+   "worship",
+   "work",
+   "funeral",
+   "healing",
+   "celebration",
+   "ceremony",
+   "teaching",
+   "stage",
+   "studio",
+   "other"
+  ],
+  "timed": false,
+  "confirm": [
+   "document",
+   "oral",
+   "listening"
+  ],
+  "what": "What the singing was for.",
+  "added": false
+ },
+ {
+  "key": "performance.place",
+  "level": "recording",
+  "type": "text",
+  "many": false,
+  "fields": {},
+  "vocab": [],
+  "timed": false,
+  "confirm": [
+   "document",
+   "oral"
+  ],
+  "what": "Where it was sung.",
+  "added": false
+ },
+ {
+  "key": "performance.date",
+  "level": "recording",
+  "type": "date",
+  "many": false,
+  "fields": {},
+  "vocab": [],
+  "timed": false,
+  "confirm": [
+   "document",
+   "oral"
+  ],
+  "what": "When: YYYY, YYYY-MM or YYYY-MM-DD.",
+  "added": false
+ },
+ {
+  "key": "performance.occasion",
+  "level": "recording",
+  "type": "text",
+  "many": false,
+  "fields": {},
+  "vocab": [],
+  "timed": false,
+  "confirm": [
+   "document",
+   "oral"
+  ],
+  "what": "The event.",
+  "added": false
+ },
+ {
+  "key": "performance.role",
+  "level": "recording",
+  "type": "object",
+  "many": true,
+  "fields": {
+   "role": "leader|responder|percussion|instrument|speaker|other",
+   "who": "text",
+   "detail": "text?"
+  },
+  "vocab": [],
+  "timed": false,
+  "confirm": [
+   "document",
+   "oral",
+   "listening"
+  ],
+  "what": "Who did what.",
+  "added": false
+ },
+ {
+  "key": "performance.movement",
+  "level": "recording",
+  "type": "object",
+  "many": true,
+  "fields": {
+   "movement": "text",
+   "relation_to_rhythm": "text?"
+  },
+  "vocab": [],
+  "timed": true,
+  "confirm": [
+   "document",
+   "oral"
+  ],
+  "what": "Movement or dance, and how it relates to the rhythm.",
+  "added": false
+ },
+ {
+  "key": "performance.participation",
+  "level": "recording",
+  "type": "object",
+  "many": true,
+  "fields": {
+   "who": "text",
+   "does": "text"
+  },
+  "vocab": [],
+  "timed": true,
+  "confirm": [
+   "document",
+   "oral",
+   "listening"
+  ],
+  "what": "What the congregation or audience does.",
+  "added": false
+ },
+ {
+  "key": "history.community",
+  "level": "song",
+  "type": "text",
+  "many": true,
+  "fields": {},
+  "vocab": [],
+  "timed": false,
+  "confirm": [
+   "document",
+   "oral"
+  ],
+  "what": "Community the song comes from, by the name it uses for itself where known.",
+  "added": false
+ },
+ {
+  "key": "history.region",
+  "level": "song",
+  "type": "text",
+  "many": true,
+  "fields": {},
+  "vocab": [],
+  "timed": false,
+  "confirm": [
+   "document",
+   "oral"
+  ],
+  "what": "Region of origin.",
+  "added": false
+ },
+ {
+  "key": "history.site_category",
+  "level": "song",
+  "type": "text",
+  "many": true,
+  "fields": {},
+  "vocab": [],
+  "timed": false,
+  "confirm": [
+   "document"
+  ],
+  "what": "Category given by the old OurChants site. A filing label, not an origin.",
+  "added": true
+ },
+ {
+  "key": "history.composer",
+  "level": "song",
+  "type": "text",
+  "many": true,
+  "fields": {},
+  "vocab": [],
+  "timed": false,
+  "confirm": [
+   "document",
+   "oral"
+  ],
+  "what": "Composer, or who is said to have received the song.",
+  "added": true
+ },
+ {
+  "key": "history.lyricist",
+  "level": "song",
+  "type": "text",
+  "many": true,
+  "fields": {},
+  "vocab": [],
+  "timed": false,
+  "confirm": [
+   "document",
+   "oral"
+  ],
+  "what": "Author of the words.",
+  "added": true
+ },
+ {
+  "key": "history.year_composed",
+  "level": "song",
+  "type": "date",
+  "many": false,
+  "fields": {},
+  "vocab": [],
+  "timed": false,
+  "confirm": [
+   "document",
+   "oral"
+  ],
+  "what": "When the song was made.",
+  "added": true
+ },
+ {
+  "key": "history.taught_by",
+  "level": "recording",
+  "type": "object",
+  "many": true,
+  "fields": {
+   "learner": "text",
+   "teacher": "text",
+   "when": "text?"
+  },
+  "vocab": [],
+  "timed": false,
+  "confirm": [
+   "document",
+   "oral"
+  ],
+  "what": "Who taught the song to this performer.",
+  "added": false
+ },
+ {
+  "key": "history.related_song",
+  "level": "song",
+  "type": "object",
+  "many": true,
+  "fields": {
+   "song": "text",
+   "relation": "text"
+  },
+  "vocab": [],
+  "timed": false,
+  "confirm": [
+   "document",
+   "listening",
+   "measurement"
+  ],
+  "what": "A related song, and how.",
+  "added": false
+ },
+ {
+  "key": "history.tune_family",
+  "level": "song",
+  "type": "text",
+  "many": true,
+  "fields": {},
+  "vocab": [],
+  "timed": false,
+  "confirm": [
+   "document",
+   "listening",
+   "measurement"
+  ],
+  "what": "Tune family.",
+  "added": false
+ },
+ {
+  "key": "history.source_note",
+  "level": "song",
+  "type": "text",
+  "many": true,
+  "fields": {},
+  "vocab": [],
+  "timed": false,
+  "confirm": [
+   "document",
+   "oral"
+  ],
+  "what": "Where the old site said the song came from.",
+  "added": true
+ },
+ {
+  "key": "history.collector",
+  "level": "recording",
+  "type": "text",
+  "many": true,
+  "fields": {},
+  "vocab": [],
+  "timed": false,
+  "confirm": [
+   "document",
+   "oral"
+  ],
+  "what": "Who recorded it.",
+  "added": false
+ },
+ {
+  "key": "history.equipment",
+  "level": "recording",
+  "type": "text",
+  "many": true,
+  "fields": {},
+  "vocab": [],
+  "timed": false,
+  "confirm": [
+   "document",
+   "oral"
+  ],
+  "what": "Recording equipment.",
+  "added": false
+ },
+ {
+  "key": "history.edit",
+  "level": "recording",
+  "type": "object",
+  "many": true,
+  "fields": {
+   "edit": "text",
+   "detail": "text?"
+  },
+  "vocab": [],
+  "timed": true,
+  "confirm": [
+   "measurement",
+   "document",
+   "listening"
+  ],
+  "what": "Edits made to the recording: cuts, fades, speed, noise removal.",
+  "added": false
+ },
+ {
+  "key": "history.published_on",
+  "level": "recording",
+  "type": "text",
+  "many": true,
+  "fields": {},
+  "vocab": [],
+  "timed": false,
+  "confirm": [
+   "document"
+  ],
+  "what": "Album or publication.",
+  "added": true
+ },
+ {
+  "key": "history.travels_as",
+  "level": "song",
+  "type": "object",
+  "many": true,
+  "fields": {
+   "label": "text",
+   "supported": "yes|partly|no|unknown",
+   "layer": "words|melody|style|ceremony use|chain?",
+   "part": "text?"
+  },
+  "vocab": [],
+  "timed": false,
+  "confirm": [
+   "document",
+   "oral"
+  ],
+  "what": "A label the song travels under, and whether the evidence supports it.",
+  "added": false
+ },
+ {
+  "key": "history.credit",
+  "level": "song",
+  "type": "object",
+  "many": true,
+  "fields": {
+   "who": "text",
+   "role": "maker|receiver|arranger|translator|singer|carrier|publisher|uploader|community|other",
+   "layer": "words|melody|style|ceremony use|chain",
+   "grade": "grade",
+   "part": "text?",
+   "when": "text?",
+   "detail": "text?",
+   "credit_kept": "yes|no|partly|unknown?"
+  },
+  "vocab": [],
+  "timed": false,
+  "confirm": [
+   "document",
+   "oral"
+  ],
+  "what": "One person or group and their role in one layer. Rival credits are separate claims.",
+  "added": false
+ },
+ {
+  "key": "history.change",
+  "level": "song",
+  "type": "object",
+  "many": true,
+  "fields": {
+   "layer": "words|melody|style|ceremony use|chain",
+   "change": "text",
+   "grade": "grade",
+   "part": "text?",
+   "by": "text?"
+  },
+  "vocab": [],
+  "timed": false,
+  "confirm": [
+   "document",
+   "listening",
+   "oral"
+  ],
+  "what": "What a carrier changed, including mishearings.",
+  "added": false
+ },
+ {
+  "key": "history.search",
+  "level": "song",
+  "type": "object",
+  "many": true,
+  "fields": {
+   "sought": "text",
+   "result": "not found|ruled out",
+   "detail": "text",
+   "layer": "words|melody|style|ceremony use|chain?",
+   "part": "text?"
+  },
+  "vocab": [],
+  "timed": false,
+  "confirm": [
+   "document",
+   "oral"
+  ],
+  "what": "Looked and not found, or ruled out. Empty means not yet looked.",
+  "added": false
+ },
+ {
+  "key": "rights.holder",
+  "level": "recording",
+  "type": "object",
+  "many": true,
+  "fields": {
+   "holder": "text",
+   "covers": "recording|composition|words|arrangement"
+  },
+  "vocab": [],
+  "timed": false,
+  "confirm": [
+   "document",
+   "oral"
+  ],
+  "what": "Who holds rights, and in what.",
+  "added": false
+ },
+ {
+  "key": "rights.community_permission",
+  "level": "recording",
+  "type": "object",
+  "many": true,
+  "fields": {
+   "permission": "granted|granted with limits|refused|asked, no answer|not asked",
+   "community": "text",
+   "terms": "text?"
+  },
+  "vocab": [],
+  "timed": false,
+  "confirm": [
+   "document",
+   "oral"
+  ],
+  "what": "What the community of origin permits, in its own terms.",
+  "added": false
+ },
+ {
+  "key": "rights.may_publish",
+  "level": "recording",
+  "type": "enum",
+  "many": false,
+  "fields": {},
+  "vocab": [
+   "yes",
+   "yes, with conditions",
+   "no"
+  ],
+  "timed": false,
+  "confirm": [
+   "document",
+   "oral"
+  ],
+  "what": "Whether the audio may go on a public site. Empty means no.",
+  "added": false
+ }
+]

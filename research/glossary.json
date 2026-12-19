@@ -1,0 +1,632 @@
+[
+ {
+  "id": "icaro",
+  "term": "icaro",
+  "aliases": [
+   "icaros",
+   "ikaro",
+   "ikaros"
+  ],
+  "category": "practice",
+  "short": "A healing song of the Peruvian Amazon, sung by a healer in plant-medicine ceremony.",
+  "more": "Healers often say an icaro was learned from a teacher or given by a plant, not composed. That is why so many icaros reach us with no maker's name."
+ },
+ {
+  "id": "ayahuasca",
+  "term": "ayahuasca",
+  "aliases": [],
+  "category": "practice",
+  "short": "A brew from the Amazon, made from the ayahuasca vine and other plants, drunk in ceremony.",
+  "more": "Many songs here are sung in ayahuasca ceremonies, in Peru, in Brazil's Santo Daime churches, and now far beyond."
+ },
+ {
+  "id": "curandero",
+  "term": "curandero",
+  "aliases": [
+   "curandera",
+   "curanderos"
+  ],
+  "category": "practice",
+  "short": "Spanish for healer. In the Peruvian Amazon, someone who leads plant-medicine ceremonies."
+ },
+ {
+  "id": "maestro",
+  "term": "maestro",
+  "aliases": [
+   "maestros"
+  ],
+  "category": "practice",
+  "short": "\"Teacher.\" In Amazonian healing, a healer's teacher, who may be a person or a plant."
+ },
+ {
+  "id": "toe",
+  "term": "toé",
+  "aliases": [
+   "floripondio"
+  ],
+  "category": "practice",
+  "short": "Peruvian names for brugmansia, a powerful and poisonous plant some Amazonian healers work with."
+ },
+ {
+  "id": "cutipa",
+  "term": "cutipa",
+  "aliases": [],
+  "category": "practice",
+  "short": "In Amazonian folk medicine, an illness said to pass to someone, often a child, from a plant, an animal or another person."
+ },
+ {
+  "id": "mal-de-aire",
+  "term": "mal de aire",
+  "aliases": [],
+  "category": "practice",
+  "short": "\"Bad air.\" In Andean and Amazonian folk medicine, an illness said to come from a harmful wind or spirit, often in children."
+ },
+ {
+  "id": "mareacion",
+  "term": "mareación",
+  "aliases": [],
+  "category": "practice",
+  "short": "Peruvian Spanish for the strong effect of ayahuasca. Some icaros are sung to call it, others to calm it."
+ },
+ {
+  "id": "takiwasi",
+  "term": "Takiwasi",
+  "aliases": [],
+  "category": "place",
+  "short": "A centre in Tarapoto, Peru, founded in 1992, that treats addiction with Amazonian medicine and psychotherapy, and publishes research on icaros."
+ },
+ {
+  "id": "shipibo",
+  "term": "Shipibo",
+  "aliases": [
+   "Shipibo-Conibo"
+  ],
+  "category": "place",
+  "short": "The Shipibo-Conibo, an Indigenous people of the Peruvian Amazon, known for their healing songs and geometric designs."
+ },
+ {
+  "id": "quechua",
+  "term": "Quechua",
+  "aliases": [
+   "Kichwa"
+  ],
+  "category": "language",
+  "short": "Indigenous languages of the Andes. Kichwa is the name used in Ecuador and parts of the Amazon. Many icaros mix Quechua and Spanish."
+ },
+ {
+  "id": "pachamama",
+  "term": "Pachamama",
+  "aliases": [],
+  "category": "practice",
+  "short": "Mother Earth, in Andean belief. Songs often call her with Mama Killa, the Moon, and Tayta Inti, the Sun."
+ },
+ {
+  "id": "mama-killa",
+  "term": "Mama Killa",
+  "aliases": [],
+  "category": "practice",
+  "short": "Mother Moon, in Quechua."
+ },
+ {
+  "id": "tayta-inti",
+  "term": "Tayta Inti",
+  "aliases": [],
+  "category": "practice",
+  "short": "Father Sun, in Quechua."
+ },
+ {
+  "id": "santo-daime",
+  "term": "Santo Daime",
+  "aliases": [
+   "Daime"
+  ],
+  "category": "practice",
+  "short": "A religion founded in the Brazilian Amazon in the 1930s by Raimundo Irineu Serra. Its services drink ayahuasca, which it calls Daime, and sing hymns.",
+  "more": "Members sing and dance to the hymns for hours, in rows, in a set order."
+ },
+ {
+  "id": "hymnal",
+  "term": "hymnal",
+  "aliases": [
+   "hymnals",
+   "hinário",
+   "hinários"
+  ],
+  "category": "practice",
+  "short": "In Santo Daime, one person's hymns, numbered in the order they came and kept under that person's name."
+ },
+ {
+  "id": "received",
+  "term": "received",
+  "aliases": [
+   "receives",
+   "receiving"
+  ],
+  "category": "practice",
+  "short": "In Santo Daime and some other traditions, songs are said to be received, not written: they come to a person whole. We keep the tradition's word."
+ },
+ {
+  "id": "padrinho",
+  "term": "padrinho",
+  "aliases": [
+   "madrinha"
+  ],
+  "category": "practice",
+  "short": "\"Godfather\" (madrinha, \"godmother\"): a title for a leader of a Santo Daime church."
+ },
+ {
+  "id": "marcha",
+  "term": "marcha",
+  "aliases": [],
+  "category": "music",
+  "short": "A march: one of the three rhythms of Santo Daime hymns, with the waltz and the mazurka. Each is danced with its own steps."
+ },
+ {
+  "id": "umbanda",
+  "term": "Umbanda",
+  "aliases": [],
+  "category": "practice",
+  "short": "A Brazilian religion that brings together African, Indigenous and Catholic traditions."
+ },
+ {
+  "id": "yemanja",
+  "term": "Yemanjá",
+  "aliases": [
+   "Iemanjá"
+  ],
+  "category": "practice",
+  "short": "In Afro-Brazilian religions, the orixá (divine being) of the sea, honoured as a mother."
+ },
+ {
+  "id": "taize",
+  "term": "Taizé",
+  "aliases": [],
+  "category": "place",
+  "short": "An ecumenical Christian community in Taizé, France, known for short sung prayers repeated many times."
+ },
+ {
+  "id": "gethsemane",
+  "term": "Gethsemane",
+  "aliases": [],
+  "category": "place",
+  "short": "The garden in Jerusalem where, in the Gospels, Jesus prayed the night before his arrest."
+ },
+ {
+  "id": "aramaic",
+  "term": "Aramaic",
+  "aliases": [],
+  "category": "language",
+  "short": "The everyday language of Jesus and his followers. Some communities still speak forms of it."
+ },
+ {
+  "id": "dup",
+  "term": "Dances of Universal Peace",
+  "aliases": [
+   "DUP"
+  ],
+  "category": "practice",
+  "short": "Simple circle dances set to sacred phrases from many religions, begun by Samuel Lewis in San Francisco in the late 1960s."
+ },
+ {
+  "id": "sufi",
+  "term": "Sufi",
+  "aliases": [
+   "Sufis",
+   "Sufism"
+  ],
+  "category": "practice",
+  "short": "Of Sufism, the mystical path within Islam, which uses music, poetry and the repetition of divine names."
+ },
+ {
+  "id": "inayat-khan",
+  "term": "Inayat Khan",
+  "aliases": [
+   "Hazrat Inayat Khan"
+  ],
+  "category": "person",
+  "short": "An Indian musician and Sufi teacher (1882 to 1927) who brought Sufi teaching to Europe and America from 1910."
+ },
+ {
+  "id": "ishq",
+  "term": "Ishq",
+  "aliases": [],
+  "category": "language",
+  "short": "Arabic and Persian for passionate love. In Sufi use, the love between the soul and God."
+ },
+ {
+  "id": "hu",
+  "term": "Hu",
+  "aliases": [],
+  "category": "language",
+  "short": "\"He\": in Sufism, a name for God, often chanted on its own."
+ },
+ {
+  "id": "mantra",
+  "term": "mantra",
+  "aliases": [
+   "mantras"
+  ],
+  "category": "practice",
+  "short": "A sacred word or phrase repeated in prayer or meditation, from Hindu, Buddhist and Sikh practice."
+ },
+ {
+  "id": "kirtan",
+  "term": "kirtan",
+  "aliases": [],
+  "category": "music",
+  "short": "Call-and-response singing of sacred names, from India."
+ },
+ {
+  "id": "bhajan",
+  "term": "bhajan",
+  "aliases": [
+   "bhajans"
+  ],
+  "category": "music",
+  "short": "A devotional song from India."
+ },
+ {
+  "id": "sikh",
+  "term": "Sikh",
+  "aliases": [
+   "Sikhs",
+   "Sikhism"
+  ],
+  "category": "practice",
+  "short": "Of Sikhism, the religion founded by Guru Nanak in the Punjab in the 15th century."
+ },
+ {
+  "id": "guru",
+  "term": "Guru",
+  "aliases": [],
+  "category": "practice",
+  "short": "In Sikhism, the ten Gurus, from Guru Nanak to Guru Gobind Singh, and the scripture, the Guru Granth Sahib."
+ },
+ {
+  "id": "japji",
+  "term": "Japji Sahib",
+  "aliases": [],
+  "category": "practice",
+  "short": "Guru Nanak's prayer that opens the Sikh scripture, recited each morning."
+ },
+ {
+  "id": "jaap",
+  "term": "Jaap Sahib",
+  "aliases": [],
+  "category": "practice",
+  "short": "A morning prayer by Guru Gobind Singh that names the qualities of God."
+ },
+ {
+  "id": "gurmukhi",
+  "term": "Gurmukhi",
+  "aliases": [],
+  "category": "language",
+  "short": "The script the Sikh scripture is written in."
+ },
+ {
+  "id": "waheguru",
+  "term": "Waheguru",
+  "aliases": [
+   "Wahe Guru"
+  ],
+  "category": "language",
+  "short": "A Sikh name for God: \"wonderful Lord\"."
+ },
+ {
+  "id": "kundalini",
+  "term": "Kundalini Yoga",
+  "aliases": [
+   "Kundalini"
+  ],
+  "category": "practice",
+  "short": "A form of yoga brought to the West by Yogi Bhajan in 1969. It uses Sikh mantras, which is how many reached circle singers."
+ },
+ {
+  "id": "rigveda",
+  "term": "Rigveda",
+  "aliases": [],
+  "category": "practice",
+  "short": "The oldest Hindu scripture: hymns in Sanskrit, composed more than 3,000 years ago."
+ },
+ {
+  "id": "gayatri",
+  "term": "Gayatri",
+  "aliases": [],
+  "category": "practice",
+  "short": "A verse of the Rigveda (3.62.10) asking the sun's light to awaken understanding; also the name of its metre."
+ },
+ {
+  "id": "savitr",
+  "term": "Savitr",
+  "aliases": [],
+  "category": "practice",
+  "short": "In the Rigveda, the god of the sun's light, especially at rising and setting."
+ },
+ {
+  "id": "kabir",
+  "term": "Kabir",
+  "aliases": [],
+  "category": "person",
+  "short": "An Indian poet-saint of the 15th century, honoured by Hindus, Muslims and Sikhs."
+ },
+ {
+  "id": "carlebach",
+  "term": "Carlebach",
+  "aliases": [
+   "Shlomo Carlebach"
+  ],
+  "category": "person",
+  "short": "Rabbi Shlomo Carlebach (1925 to 1994), whose melodies are sung far beyond the synagogue."
+ },
+ {
+  "id": "pagan",
+  "term": "Pagan",
+  "aliases": [
+   "Pagans",
+   "Paganism"
+  ],
+  "category": "practice",
+  "short": "Of modern Pagan religions, revived since the 20th century, which honour nature and old gods and goddesses."
+ },
+ {
+  "id": "reclaiming",
+  "term": "Reclaiming",
+  "aliases": [],
+  "category": "practice",
+  "short": "A Pagan tradition and community begun in San Francisco around 1980 by Starhawk and others, known for its chants."
+ },
+ {
+  "id": "starhawk",
+  "term": "Starhawk",
+  "aliases": [],
+  "category": "person",
+  "short": "An American writer and teacher of Goddess spirituality, and a founder of Reclaiming."
+ },
+ {
+  "id": "sabbat",
+  "term": "Sabbat",
+  "aliases": [
+   "Sabbats"
+  ],
+  "category": "practice",
+  "short": "One of eight seasonal festivals in the modern Pagan year, at the solstices, the equinoxes and the days between."
+ },
+ {
+  "id": "solstice",
+  "term": "solstice",
+  "aliases": [
+   "solstices"
+  ],
+  "category": "practice",
+  "short": "The longest or shortest day of the year, in June and December."
+ },
+ {
+  "id": "equinox",
+  "term": "equinox",
+  "aliases": [
+   "equinoxes"
+  ],
+  "category": "practice",
+  "short": "The two days a year, in March and September, when day and night are about equal."
+ },
+ {
+  "id": "lucina",
+  "term": "Lucina",
+  "aliases": [],
+  "category": "person",
+  "short": "A Roman goddess of light and childbirth."
+ },
+ {
+  "id": "brigid",
+  "term": "Brigid",
+  "aliases": [],
+  "category": "person",
+  "short": "An Irish goddess, and later a saint, of fire, poetry and healing."
+ },
+ {
+  "id": "kore",
+  "term": "Kore",
+  "aliases": [
+   "Persephone"
+  ],
+  "category": "person",
+  "short": "In Greek myth, Persephone, also called Kore, daughter of Demeter the grain goddess. She is taken to the underworld and returns each spring."
+ },
+ {
+  "id": "demeter",
+  "term": "Demeter",
+  "aliases": [],
+  "category": "person",
+  "short": "The Greek goddess of grain and the harvest, mother of Persephone."
+ },
+ {
+  "id": "rainbow-gathering",
+  "term": "Rainbow Gathering",
+  "aliases": [
+   "Rainbow Gatherings"
+  ],
+  "category": "practice",
+  "short": "Free outdoor gatherings held since 1972, where circle singing is common. Many songs here spread through them."
+ },
+ {
+  "id": "nac",
+  "term": "Native American Church",
+  "aliases": [],
+  "category": "practice",
+  "short": "A religion practised in many Native American nations, whose all-night ceremonies include peyote and songs."
+ },
+ {
+  "id": "lakota",
+  "term": "Lakota",
+  "aliases": [],
+  "category": "place",
+  "short": "A Native American people of the northern Great Plains."
+ },
+ {
+  "id": "kahoolawe",
+  "term": "Kahoʻolawe",
+  "aliases": [],
+  "category": "place",
+  "short": "A Hawaiian island used by the US Navy for bombing practice until 1990, now held in trust for the Hawaiian people. The Protect Kahoʻolawe ʻOhana restores it and keeps its ceremonies."
+ },
+ {
+  "id": "oli",
+  "term": "oli",
+  "aliases": [],
+  "category": "music",
+  "short": "Hawaiian chant, sung without dance."
+ },
+ {
+  "id": "mele",
+  "term": "mele",
+  "aliases": [],
+  "category": "music",
+  "short": "Hawaiian song or poem."
+ },
+ {
+  "id": "hula",
+  "term": "hula",
+  "aliases": [],
+  "category": "music",
+  "short": "Hawaiian dance, performed to chant or song."
+ },
+ {
+  "id": "olelo-noeau",
+  "term": "ʻŌlelo Noʻeau",
+  "aliases": [],
+  "category": "language",
+  "short": "Hawaiian proverbs and poetic sayings. Mary Kawena Pukui gathered nearly 3,000 of them in a book of that name, published in 1983."
+ },
+ {
+  "id": "yoruba",
+  "term": "Yoruba",
+  "aliases": [],
+  "category": "place",
+  "short": "A people and language of West Africa, mainly Nigeria, whose religion lives on in Brazil and Cuba."
+ },
+ {
+  "id": "capo",
+  "term": "capo",
+  "aliases": [],
+  "category": "music",
+  "short": "A clamp across a guitar's neck that raises every string. \"Capo III\" means at the third fret."
+ },
+ {
+  "id": "progression",
+  "term": "chord progression",
+  "aliases": [
+   "progression"
+  ],
+  "category": "music",
+  "short": "The order of chords a song moves through."
+ },
+ {
+  "id": "round",
+  "term": "round",
+  "aliases": [
+   "canon",
+   "Kanon"
+  ],
+  "category": "music",
+  "short": "A song in which groups start the same tune at different times, so it overlaps with itself."
+ },
+ {
+  "id": "grade",
+  "term": "grade",
+  "aliases": [
+   "grades"
+  ],
+  "category": "method",
+  "short": "How strong a piece of evidence is, from 5 (our hypothesis) up to 1 (a dated record). See the ladder on the About page."
+ },
+ {
+  "id": "layer",
+  "term": "layer",
+  "aliases": [
+   "layers"
+  ],
+  "category": "method",
+  "short": "Which part of a song a fact is about: its words, its melody, its style, its use in ceremony, or the chain of people who passed it on."
+ },
+ {
+  "id": "chain",
+  "term": "chain",
+  "aliases": [],
+  "category": "method",
+  "short": "The people, books and recordings that passed a song on, in order."
+ },
+ {
+  "id": "carrier",
+  "term": "carrier",
+  "aliases": [
+   "carriers"
+  ],
+  "category": "method",
+  "short": "Someone who passed a song on without making it. Carriers matter: they decide whether the maker's name travels with it."
+ },
+ {
+  "id": "maker",
+  "term": "maker",
+  "aliases": [
+   "makers"
+  ],
+  "category": "method",
+  "short": "Whoever made the words or the melody. We say maker, not composer, because many songs here were made without writing anything down."
+ },
+ {
+  "id": "receiver",
+  "term": "receiver",
+  "aliases": [],
+  "category": "method",
+  "short": "Someone a song came to, in a tradition that says songs are received, not made."
+ },
+ {
+  "id": "arranger",
+  "term": "arranger",
+  "aliases": [],
+  "category": "method",
+  "short": "Someone who made a new setting of an existing song."
+ },
+ {
+  "id": "verified",
+  "term": "verified",
+  "aliases": [],
+  "category": "method",
+  "short": "Two independent sources agree. Pages that copy each other count as one source."
+ },
+ {
+  "id": "proposed",
+  "term": "proposed",
+  "aliases": [],
+  "category": "method",
+  "short": "One source so far. Held, not yet confirmed."
+ },
+ {
+  "id": "disputed",
+  "term": "disputed",
+  "aliases": [],
+  "category": "method",
+  "short": "Sources disagree, and the page shows both."
+ },
+ {
+  "id": "practitioner",
+  "term": "practitioner",
+  "aliases": [],
+  "category": "method",
+  "short": "Grade 2: someone inside the tradition says so, such as a singer, a teacher, or the maker in their own words."
+ },
+ {
+  "id": "documented",
+  "term": "documented",
+  "aliases": [],
+  "category": "method",
+  "short": "Grade 1: a dated record says so, such as a book, a hymnal, an album or a published credit."
+ },
+ {
+  "id": "hypothesis",
+  "term": "hypothesis",
+  "aliases": [],
+  "category": "method",
+  "short": "Grade 5: our own guess, stated as a guess. Worth testing, not worth repeating as fact."
+ }
+]
