@@ -8,7 +8,7 @@ Ours: r176 (singer not recorded). Old site credit: none; "sky simbax".
 
 "O grandioso sol, sol central, ilumina": great sun, central sun, give light. Simon Jano, who recorded it, calls it a song "escrito por Gui Mendonça".
 
-A medicine-song site notes that singers swap in what they honour: stars, fire, water, the forest. Ours calls on the sun, the moon, a star and the queen of the forest.
+A medicine-song site notes that singers swap in what they honor: stars, fire, water, the forest. Ours calls on the sun, the moon, a star and the queen of the forest.
 
 ## The evidence
 

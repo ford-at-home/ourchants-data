@@ -31,4 +31,4 @@ The form on each song opens an issue on GitHub. A small automated step labels it
 
 ## Rights
 
-The code is free to reuse under the MIT licence. The song histories and the database are free to reuse with credit, under Creative Commons Attribution 4.0. The recordings, lyrics and chords are not ours to license: they belong to the people who made and sang them, and every one is credited on its page. If you made or sang something here and want it credited differently or taken down, ask through the form.
+The code is free to reuse under the MIT license. The song histories and the database are free to reuse with credit, under Creative Commons Attribution 4.0. The recordings, lyrics and chords are not ours to license: they belong to the people who made and sang them, and every one is credited on its page. If you made or sang something here and want it credited differently or taken down, ask through the form.

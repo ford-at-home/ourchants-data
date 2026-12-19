@@ -8,7 +8,7 @@ Ours: r082 (album tag "Musica Amazonica Shamanica", grouping "Icaros"). Old site
 
 In 1966 a Peruvian singer called El Cholo Berrocal put out a popular song about a shepherd, "El Pastorcito". It is credited to Héctor Torres Becerra, a composer of waltzes and boleros. In the chorus, a storm is coming. The singer wants his poncho and calls his girl over, because it is going to rain hard.
 
-Someone carried that chorus into ayahuasca circles. We don't know who. The shepherd and his sheep disappeared. "Va a llover duro, cholita ven", it's going to rain hard, come here, was misheard as "dura cholita bien", and the translation that travelled with it became "Brown-skin woman endures well."
+Someone carried that chorus into ayahuasca circles. We don't know who. The shepherd and his sheep disappeared. "Va a llover duro, cholita ven", it's going to rain hard, come here, was misheard as "dura cholita bien", and the translation that traveled with it became "Brown-skin woman endures well."
 
 So a line about the weather became a line about a woman's strength, and a pop song became an icaro. Whether the tune survived, nobody has checked yet.
 
@@ -19,7 +19,7 @@ So a line about the weather became a line about a woman's strength, and a pop so
 | Words | "El Pastorcito", on El Cholo Berrocal's 1966 album of the same name (Discos MAG, Lima). Its chorus is our song's whole text. | 1 | A, B |
 | Author | Héctor Torres Becerra (Motupe, Peru, 1931-2024), a composer of waltzes and boleros. Streaming credits on two releases and a 2022 medley name him; his obituary does not mention this song. | 1 for the credit | C, D, E, F |
 | Author, rival credits | "Traditional" on Grupo Markhawasy's 2020 release; Juan Apaza on a 2025 release of the same title. Neither was compared with our song. | 1 for the credits, 5 as author | H, I |
-| Words, changed | The original asks for the poncho because a storm is near and it will rain hard: "va a llover duro, cholita ven". The circle version misheard this as "dura cholita bien", and the translation that travelled with it became "Brown-skin woman endures well". The verses about the shepherd and his sheep are gone. | 1, by comparing texts | A, our lyrics |
+| Words, changed | The original asks for the poncho because a storm is near and it will rain hard: "va a llover duro, cholita ven". The circle version misheard this as "dura cholita bien", and the translation that traveled with it became "Brown-skin woman endures well". The verses about the shepherd and his sheep are gone. | 1, by comparing texts | A, our lyrics |
 | Melody | Whether ours is the 1966 tune is unknown until a person compares them | unknown | |
 | Style | Berrocal sang Peruvian coastal and Andean popular music | 3 | G |
 | Ceremony use | Sung in ayahuasca circles, on a CD of icaros | 1 for the label | the CD |

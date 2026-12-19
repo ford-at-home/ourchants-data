@@ -6,7 +6,7 @@ Ours: r070 (Don Evangelino Murayay). Old site credit: none; "Don Evangelino Mura
 
 ## The story
 
-Diego Palma's songbook prints this as "an original icaro of Don Aquilino Chujandama", for *cutipa* or *mal de aire* in a child. Its words are close to ours. The Takiwasi centre also names Chujandama for it.
+Diego Palma's songbook prints this as "an original icaro of Don Aquilino Chujandama", for *cutipa* or *mal de aire* in a child. Its words are close to ours. The Takiwasi center also names Chujandama for it.
 
 Ours is sung by Don Evangelino Murayay, the name [José Campos](../people/jose-campos.md) records under. It is called the icaro of the *floripondio*, toé. The translation here says "I sing this song for you, Toé".
 

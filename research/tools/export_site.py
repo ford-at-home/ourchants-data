@@ -212,7 +212,7 @@ def main(out, audio=False):
         donate=None,           # the donation link: set when Ford's sponsor page exists
         funding=dict(goal_usd_per_year=30, covers='the domain name and hosting that keep this site online',
                      goes_to='Ford Prior, who keeps the site running'),  # Ford, 2026-12-19
-        licences=dict(code='MIT', research='CC BY 4.0', recordings='Not licensed by us: rights stay with the makers and singers credited on each song.'),
+        licenses=dict(code='MIT', research='CC BY 4.0', recordings='Not licensed by us: rights stay with the makers and singers credited on each song.'),
         repo=REPO, counts=dict(songs=len(songs), recordings=len(R), stories=sum(1 for s in songs if s['history'])),
     )
 
