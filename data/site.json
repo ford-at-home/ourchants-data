@@ -1,13 +1,46 @@
 {
  "name": "OurChants",
  "purpose": "Learn the songs sung in ceremony and circle, and see where each one came from.",
- "attribution": "Recordings, lyrics and chords were gathered by Laurence, who founded ourchants.org,, from the singers and circles named on each song. Each recording is credited to its singer as the old site credited it. The song histories are new research, with their sources linked.",
+ "attribution": "Recordings, lyrics and chords were gathered by Laurence, who founded ourchants.org, from the singers and circles named on each song. Each recording is credited to its singer as ourchants.org credited it. The song histories are new research, with their sources linked.",
  "grades": {
   "1": "documented",
   "2": "practitioner",
   "3": "scholar",
   "5": "hypothesis"
  },
+ "ladder": [
+  {
+   "grade": 5,
+   "name": "hypothesis",
+   "meaning": "Our own guess, stated as a guess. Worth testing, not worth repeating as fact."
+  },
+  {
+   "grade": 4,
+   "name": "computed",
+   "meaning": "Two tunes or texts measured as alike. Never counted as proof that one came from the other, so no credit here rests on it."
+  },
+  {
+   "grade": 3,
+   "name": "scholar",
+   "meaning": "A researcher's published account."
+  },
+  {
+   "grade": 2,
+   "name": "practitioner",
+   "meaning": "Someone inside the tradition says so: a singer, a teacher, or the maker in their own words."
+  },
+  {
+   "grade": 1,
+   "name": "documented",
+   "meaning": "A dated record says so: a book, a hymnal, an album, a published credit."
+  }
+ ],
+ "sources_axis": {
+  "proposed": "One source so far.",
+  "verified": "Two independent sources agree.",
+  "disputed": "Sources disagree."
+ },
+ "chords_note": "Chords come from the songbooks, one chord line for each sung line. Where the lines match, each chord sits over its line; where it falls inside the line is spread evenly, not transcribed. Where the lines do not match, the progression is shown above the words.",
  "statuses": {
   "verified": "two independent sources agree",
   "proposed": "one source so far",
