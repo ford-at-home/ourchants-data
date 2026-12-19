@@ -14,7 +14,7 @@ from urllib.parse import urlparse
 from chord_sheet import sheet
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
-PUBLIC_TOOLS = ('chants.py', 'make_model.py', 'export_site.py', 'chord_sheet.py', 'test_chants.py', 'test_chord_sheet.py')
+PUBLIC_TOOLS = ('chants.py', 'make_model.py', 'export_site.py', 'chord_sheet.py', 'test_chants.py', 'test_chord_sheet.py', 'waveform.py')
 BASE = 'https://ford-at-home.github.io/ourchants-data'
 REPO = 'https://github.com/ford-at-home/ourchants-data'
 
@@ -209,7 +209,9 @@ def main(out, audio=False):
         statuses={'verified': 'two independent sources agree', 'proposed': 'one source so far', 'disputed': 'sources disagree'},
         how_built=open(os.path.join(ROOT, 'docs/how-it-is-built.md'), encoding='utf-8').read(),
         site_code_repo=None,   # set when the Lovable project is connected to a public GitHub repository
-        donate=None,           # set only when Ford names where donations go
+        donate=None,           # the donation link: set when Ford's sponsor page exists
+        funding=dict(goal_usd_per_year=30, covers='the domain name and hosting that keep this site online',
+                     goes_to='Ford Prior, who keeps the site running'),  # Ford, 2026-12-19
         licences=dict(code='MIT', research='CC BY 4.0', recordings='Not licensed by us: rights stay with the makers and singers credited on each song.'),
         repo=REPO, counts=dict(songs=len(songs), recordings=len(R), stories=sum(1 for s in songs if s['history'])),
     )
@@ -230,7 +232,8 @@ def main(out, audio=False):
     for p in people: p['glossary'] = terms_in(p['markdown'])
 
     os.makedirs(os.path.join(out, 'data'), exist_ok=True)
-    for name, obj in (('songs', songs), ('people', people), ('site', site), ('glossary', glossary)):
+    waves = json.load(open(os.path.join(ROOT, 'data/waveforms.json')))  # tools/waveform.py, one outline per recording
+    for name, obj in (('songs', songs), ('people', people), ('site', site), ('glossary', glossary), ('waveforms', waves)):
         with open(os.path.join(out, 'data', name + '.json'), 'w', encoding='utf-8') as h:
             json.dump(obj, h, ensure_ascii=False, indent=1)
     # the research itself, for anyone to read, check or reuse
