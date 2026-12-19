@@ -1,0 +1,37 @@
+name: Triage requests
+on:
+  issues:
+    types: [opened, edited]
+permissions:
+  issues: write
+jobs:
+  triage:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/github-script@v7
+        with:
+          script: |
+            const issue = context.payload.issue;
+            const body = (issue.body || '') + '\n' + issue.title;
+            const types = {
+              'Correction': 'correction', 'Credit or history': 'credit', 'Lyrics': 'lyrics',
+              'Recording': 'recording', 'New song': 'new-song', 'Take down': 'take-down', 'Other': 'other'
+            };
+            const m = body.match(/###\s*Type\s*\n+\s*([^\n]+)/i) || body.match(/^Type:\s*(.+)$/im);
+            let label = m && types[m[1].trim()];
+            if (!label) {
+              const t = body.toLowerCase();
+              label = /take down|remove|permission|sacred|not be shared/.test(t) ? 'take-down'
+                : /wrote|composer|credit|origin|history|received/.test(t) ? 'credit'
+                : /lyric|words|verse/.test(t) ? 'lyrics'
+                : /recording|audio|singer|sings/.test(t) ? 'recording'
+                : /add|new song|missing/.test(t) ? 'new-song' : 'other';
+            }
+            const labels = ['needs-review', label];
+            if (label === 'take-down') labels.push('priority');
+            const colors = {correction:'d93f0b', credit:'5319e7', lyrics:'0e8a16', recording:'1d76db', 'new-song':'fbca04', 'take-down':'b60205', other:'cccccc', priority:'b60205', 'needs-review':'ededed'};
+            for (const l of labels) {
+              try { await github.rest.issues.getLabel({...context.repo, name: l}); }
+              catch { await github.rest.issues.createLabel({...context.repo, name: l, color: colors[l] || 'cccccc'}); }
+            }
+            await github.rest.issues.addLabels({...context.repo, issue_number: issue.number, labels});

@@ -1,0 +1,22 @@
+{
+ "name": "OurChants",
+ "purpose": "Learn the songs sung in ceremony and circle, and see where each one came from.",
+ "attribution": "Recordings, lyrics and chords were gathered by Laurence, who founded ourchants.org,, from the singers and circles named on each song. Each recording is credited to its singer as the old site credited it. The song histories are new research, with their sources linked.",
+ "grades": {
+  "1": "documented",
+  "2": "practitioner",
+  "3": "scholar",
+  "5": "hypothesis"
+ },
+ "statuses": {
+  "verified": "two independent sources agree",
+  "proposed": "one source so far",
+  "disputed": "sources disagree"
+ },
+ "repo": "https://github.com/ford-at-home/ourchants-data",
+ "counts": {
+  "songs": 180,
+  "recordings": 193,
+  "stories": 73
+ }
+}

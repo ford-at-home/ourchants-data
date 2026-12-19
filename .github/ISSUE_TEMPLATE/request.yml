@@ -1,0 +1,20 @@
+name: Request or correction
+description: Fix a song, add a credit, suggest a song, or ask for something to be taken down
+labels: [needs-review]
+body:
+  - type: dropdown
+    id: type
+    attributes:
+      label: Type
+      options: [Correction, Credit or history, Lyrics, Recording, New song, Take down, Other]
+    validations: {required: true}
+  - type: input
+    id: song
+    attributes: {label: Song, description: "Title or link, if it is about one song"}
+  - type: textarea
+    id: details
+    attributes: {label: Details, description: "What should change, and how you know. A link or a book helps."}
+    validations: {required: true}
+  - type: input
+    id: contact
+    attributes: {label: Your name or email (optional)}
